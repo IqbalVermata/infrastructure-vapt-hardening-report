@@ -33,4 +33,4 @@ Dokumen laporan lengkap di repositori ini memuat 13 panduan konfigurasi siap ter
 9. Pembaruan firmware MikroTik RouterOS (dari branch v6 usang ke versi terbaru) dan migrasi VPN PPTP ke WireGuard.
 10. Penonaktifan antarmuka manajemen Webfig publik pada 23 perangkat MikroTik dan pemblokiran trafik *Open DNS Resolver* pada 36 IP dari antarmuka WAN.
 
-📄 **Dokumen Lengkap:** Silakan lihat file PDF laporan terlampir (`Laporan_VAPT_ISP_Redacted_v4.pdf`) di repositori ini.
+📄 **Dokumen Lengkap:** Silakan lihat file PDF laporan terlampir di repositori ini.
